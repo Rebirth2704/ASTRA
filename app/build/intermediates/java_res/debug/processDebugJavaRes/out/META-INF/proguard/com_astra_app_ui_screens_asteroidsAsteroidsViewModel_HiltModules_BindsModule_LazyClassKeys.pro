@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.asteroids.AsteroidsViewModel

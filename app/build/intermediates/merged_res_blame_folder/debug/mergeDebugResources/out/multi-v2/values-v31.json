@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.astra.app-mergeDebugResources-2:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\carlo\\.gradle\\caches\\9.0.0\\transforms\\a0bfdc0c6a0b711a12ac2737c5c75dd9\\transformed\\core-splashscreen-1.0.1\\res\\values-v31\\values-v31.xml",
+                    "from": {
+                        "startLines": "2,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,473",
+                        "endLines": "8,13",
+                        "endColumns": "12,12",
+                        "endOffsets": "468,697"
+                    }
+                }
+            ]
+        }
+    ]
+}

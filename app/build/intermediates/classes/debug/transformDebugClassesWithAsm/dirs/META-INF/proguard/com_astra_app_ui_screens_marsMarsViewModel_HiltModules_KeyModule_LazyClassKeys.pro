@@ -1,0 +1,8 @@
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.asteroids.AsteroidsViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.asteroids.AsteroidsViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.favorites.FavoritesViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.favorites.FavoritesViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.home.HomeViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.home.HomeViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.mars.MarsViewModel
+-keep,allowobfuscation,allowshrinking class com.astra.app.ui.screens.mars.MarsViewModel
